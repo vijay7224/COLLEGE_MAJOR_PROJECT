@@ -1,0 +1,10 @@
+Flask
+Werkzeug
+pymongo
+PyPDF2
+scikit-learn
+google-generativeai
+dnspython
+numpy
+pandas
+gunicorn
